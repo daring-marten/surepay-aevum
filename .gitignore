@@ -1,0 +1,20 @@
+# dependencies / build output
+node_modules/
+web/dist/
+web/public/config.json
+
+# foundry
+contracts/cache/
+contracts/broadcast/
+contracts/out/build-info/
+
+# local secrets & tooling — never commit
+secrets/
+tools/
+starter-kit-ref/
+
+# misc
+*.log
+.DS_Store
+STATUS.md
+contracts/out/

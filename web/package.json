@@ -1,0 +1,25 @@
+{
+  "name": "surepay-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "gen-abi": "node scripts/gen-abi.mjs",
+    "seed": "node scripts/deploy.mjs",
+    "serve": "node server/server.mjs",
+    "deploy:testnet": "node scripts/deploy.mjs --testnet"
+  },
+  "dependencies": {
+    "qrcode": "^1.5.4",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^6.0.0"
+  }
+}

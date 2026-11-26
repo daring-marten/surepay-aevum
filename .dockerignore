@@ -1,0 +1,11 @@
+**/node_modules
+web/dist
+web/public/config.json
+contracts/cache
+contracts/broadcast
+contracts/out/build-info
+secrets
+starter-kit-ref
+tools
+.git
+*.log
