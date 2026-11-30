@@ -21,6 +21,7 @@ export function PayPage({ network, wallet, invoiceId, config }) {
   const [error, setError] = useState("");
 
   const load = useCallback(async () => {
+    if (!contracts.invoices) return; // config.json not loaded yet — wait for real addresses
     setLoading(true);
     setError("");
     try {
