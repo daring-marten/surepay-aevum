@@ -142,8 +142,8 @@ access control (`forge test`).
 | Item | Address / tx |
 | --- | --- |
 | tUSD8 (official) | `0x456569838f1d43009A91ebA4263147Afd7233483` |
-| PayeeRegistry | _pending faucet funding — see STATUS_ |
-| InvoicePayments | _pending faucet funding — see STATUS_ |
+| PayeeRegistry | [`0xc106cfd0e996d0643aae10a8482c3e403923d89b`](https://explorer-test.qday.info/address/0xc106cfd0e996d0643aae10a8482c3e403923d89b) (deploy tx `0x1d3a3df1edffe3df6b5ece25a1e2932e3bc1b78376cdb3e74d8e6d5b0b191012`) |
+| InvoicePayments | [`0xca19cf5dc3b9ed08be2ba7ec232dbfc7124837f8`](https://explorer-test.qday.info/address/0xca19cf5dc3b9ed08be2ba7ec232dbfc7124837f8) (deploy tx `0x5fc4b15ecff5bf1751b54e3663e57ee69d1701e0b5255f25f6dba01f3003cb8b`, block 4479348) |
 
 Explorer: <https://explorer-test.qday.info> · RPC: `https://rpc-test.qday.info`
 (Note: explorer contract verification is not live yet; addresses + this repo
