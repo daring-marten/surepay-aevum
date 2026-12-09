@@ -1,0 +1,31 @@
+{
+  "x402Version": 2,
+  "error": "Payment Required via x402 v2 (Base USDC) or pass x-pluck-key header.",
+  "resource": {
+    "url": "https://plucklive.com/api/x402/url-markdown?url=https%3A%2F%2Fexample.com",
+    "method": "GET",
+    "description": "Deterministic zero-LLM clean Markdown, headings, price, links & JSON-LD extractor from any public URL ($0.002 Base USDC)",
+    "mimeType": "application/json",
+    "tags": [
+      "Scraper",
+      "Markdown",
+      "Web",
+      "Data"
+    ],
+    "serviceName": "Pluck"
+  },
+  "accepts": [
+    {
+      "scheme": "exact",
+      "network": "eip155:8453",
+      "amount": "2000",
+      "asset": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "payTo": "0xF6e3166Bf52751813215A0e2BF2f96B6f7DdC228",
+      "maxTimeoutSeconds": 300,
+      "extra": {
+        "name": "USD Coin",
+        "version": "2"
+      }
+    }
+  ]
+}
